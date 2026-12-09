@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://geotruth.github.io/index.html</loc>
+    <lastmod>2026-12-09T22:03:16.302Z</lastmod>
+  </url>
+  <url>
     <loc>https://geotruth.github.io/dashboard.html</loc>
-    <lastmod>2026-12-09T06:26:30.561Z</lastmod>
+    <lastmod>2026-12-09T22:03:16.293Z</lastmod>
   </url>
   <url>
     <loc>https://geotruth.github.io/about.html</loc>
-    <lastmod>2026-12-09T06:26:30.406Z</lastmod>
-  </url>
-  <url>
-    <loc>https://geotruth.github.io/index.html</loc>
-    <lastmod>2026-12-09T06:26:30.573Z</lastmod>
+    <lastmod>2026-12-09T22:03:16.178Z</lastmod>
   </url>
 </urlset>
